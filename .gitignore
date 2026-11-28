@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# raw Kaggle files (too large / not ours to redistribute)
+data/raw/
+.venv/
+.DS_Store
+
